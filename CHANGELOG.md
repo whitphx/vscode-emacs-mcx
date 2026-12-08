@@ -1,5 +1,11 @@
 # Change Log
 
+## 0.111.10
+
+### Patch Changes
+
+- [#3136](https://github.com/whitphx/vscode-emacs-mcx/pull/3136) [`d47211d`](https://github.com/whitphx/vscode-emacs-mcx/commit/d47211d6def44fdb4ea4847068b9a257b7dfb60e) Thanks [@whitphx-changesets-bot](https://github.com/apps/whitphx-changesets-bot)! - Update keybindings from the latest remote definitions.
+
 ## 0.111.9
 
 ### Patch Changes
