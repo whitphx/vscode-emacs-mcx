@@ -552,12 +552,12 @@
       {
         "key": "ctrl+g",
         "command": "editor.action.hideEmptyEditorHint",
-        "when": "editorTextFocus && emptyEditorHintActionsVisible && !editorHasMultipleSelections && !editorHasSelection"
+        "when": "editorTextFocus && emptyEditorHintVisible && !editorHasMultipleSelections && !editorHasSelection"
       },
       {
         "key": "escape escape escape",
         "command": "editor.action.hideEmptyEditorHint",
-        "when": "editorTextFocus && emptyEditorHintActionsVisible && !editorHasMultipleSelections && !editorHasSelection && config.emacs-mcx.useMetaPrefixEscape"
+        "when": "editorTextFocus && emptyEditorHintVisible && !editorHasMultipleSelections && !editorHasSelection && config.emacs-mcx.useMetaPrefixEscape"
       },
       {
         "key": "ctrl+g",
@@ -1301,13 +1301,13 @@
       },
       {
         "key": "ctrl+g",
-        "command": "workbench.actions.workbench.panel.output.clearFilterText",
-        "when": "outputFilterFocus && isLinux"
+        "command": "chat.models.action.clearSearchResults",
+        "when": "inModelsEditor && inModelsSearch && isWindows"
       },
       {
         "key": "escape escape escape",
-        "command": "workbench.actions.workbench.panel.output.clearFilterText",
-        "when": "outputFilterFocus && isLinux && config.emacs-mcx.useMetaPrefixEscape"
+        "command": "chat.models.action.clearSearchResults",
+        "when": "inModelsEditor && inModelsSearch && isWindows && config.emacs-mcx.useMetaPrefixEscape"
       },
       {
         "key": "ctrl+s",
