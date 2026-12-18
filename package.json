@@ -851,6 +851,16 @@
       },
       {
         "key": "ctrl+g",
+        "command": "editor.action.inlineSuggest.hide",
+        "when": "inChatInput && inlineEditIsVisible || inChatInput && inlineSuggestionVisible"
+      },
+      {
+        "key": "escape escape escape",
+        "command": "editor.action.inlineSuggest.hide",
+        "when": "(inChatInput && inlineEditIsVisible || inChatInput && inlineSuggestionVisible) && config.emacs-mcx.useMetaPrefixEscape"
+      },
+      {
+        "key": "ctrl+g",
         "command": "hideSuggestWidget",
         "when": "suggestWidgetVisible && textInputFocus"
       },
@@ -1008,6 +1018,16 @@
         "key": "escape escape escape",
         "command": "workbench.action.browser.stopElementSelection",
         "when": "browserElementSelectionMode && activeEditor == 'workbench.editor.browser' && config.emacs-mcx.useMetaPrefixEscape"
+      },
+      {
+        "key": "ctrl+g",
+        "command": "workbench.action.chat.dismissSuggestedRequest",
+        "when": "chatSessionHasSuggestedRequest && inChatInput && !chatInputHasText && !chatSessionCurrentlyEditing && !chatSessionCurrentlyEditingInput && !inlineSuggestionVisible && !suggestWidgetVisible"
+      },
+      {
+        "key": "escape escape escape",
+        "command": "workbench.action.chat.dismissSuggestedRequest",
+        "when": "chatSessionHasSuggestedRequest && inChatInput && !chatInputHasText && !chatSessionCurrentlyEditing && !chatSessionCurrentlyEditingInput && !inlineSuggestionVisible && !suggestWidgetVisible && config.emacs-mcx.useMetaPrefixEscape"
       },
       {
         "key": "ctrl+g",
@@ -1182,12 +1202,22 @@
       {
         "key": "ctrl+g",
         "command": "workbench.action.closeModalEditor",
-        "when": "editorPartModal && !editorFocus && !listFocus"
+        "when": "editorPartModal && !editorFocus && !inQuickInput && !listFocus"
       },
       {
         "key": "escape escape escape",
         "command": "workbench.action.closeModalEditor",
-        "when": "editorPartModal && !editorFocus && !listFocus && config.emacs-mcx.useMetaPrefixEscape"
+        "when": "editorPartModal && !editorFocus && !inQuickInput && !listFocus && config.emacs-mcx.useMetaPrefixEscape"
+      },
+      {
+        "key": "ctrl+g",
+        "command": "",
+        "when": "appearanceCustomizationHexInputFocus"
+      },
+      {
+        "key": "escape escape escape",
+        "command": "",
+        "when": "appearanceCustomizationHexInputFocus && config.emacs-mcx.useMetaPrefixEscape"
       },
       {
         "key": "ctrl+g",
@@ -1198,6 +1228,26 @@
         "key": "escape escape escape",
         "command": "imageCarousel.cancelMarkUp",
         "when": "imageCarouselMarkingUp && config.emacs-mcx.useMetaPrefixEscape"
+      },
+      {
+        "key": "ctrl+g",
+        "command": "modelRouterForm.keepChanges",
+        "when": "modelRouterFormChanged"
+      },
+      {
+        "key": "escape escape escape",
+        "command": "modelRouterForm.keepChanges",
+        "when": "modelRouterFormChanged && config.emacs-mcx.useMetaPrefixEscape"
+      },
+      {
+        "key": "ctrl+g",
+        "command": "sessions.workspaceEditor.hideColors",
+        "when": "sessionWorkspaceEditorColorsVisible"
+      },
+      {
+        "key": "escape escape escape",
+        "command": "sessions.workspaceEditor.hideColors",
+        "when": "sessionWorkspaceEditorColorsVisible && config.emacs-mcx.useMetaPrefixEscape"
       },
       {
         "key": "ctrl+g",
@@ -1288,26 +1338,6 @@
         "key": "escape escape escape",
         "command": "diffEditor.exitCompareMove",
         "when": "comparingMovedCode && config.emacs-mcx.useMetaPrefixEscape"
-      },
-      {
-        "key": "ctrl+g",
-        "command": "chat.models.action.clearSearchResults",
-        "when": "inModelsEditor && inModelsSearch && isLinux"
-      },
-      {
-        "key": "escape escape escape",
-        "command": "chat.models.action.clearSearchResults",
-        "when": "inModelsEditor && inModelsSearch && isLinux && config.emacs-mcx.useMetaPrefixEscape"
-      },
-      {
-        "key": "ctrl+g",
-        "command": "chat.models.action.clearSearchResults",
-        "when": "inModelsEditor && inModelsSearch && isWindows"
-      },
-      {
-        "key": "escape escape escape",
-        "command": "chat.models.action.clearSearchResults",
-        "when": "inModelsEditor && inModelsSearch && isWindows && config.emacs-mcx.useMetaPrefixEscape"
       },
       {
         "key": "ctrl+s",
