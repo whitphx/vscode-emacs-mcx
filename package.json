@@ -8223,7 +8223,7 @@
     "@types/mocha": "^10.0.10",
     "@types/node": "^24.19.5",
     "@types/sinon": "^22.0.2",
-    "@types/vscode": "^1.89.0",
+    "@types/vscode": "^1.150.0",
     "@types/webpack-env": "^1.18.8",
     "@vscode/test-electron": "^3.1.0",
     "@vscode/test-web": "^0.0.80",
