@@ -8244,7 +8244,7 @@
     "sinon": "^22.1.0",
     "strip-json-comments": "^5.1.0",
     "ts-loader": "^9.6.2",
-    "tsc-alias": "^1.9.11",
+    "tsc-alias": "^1.9.12",
     "tsconfig-paths-webpack-plugin": "^4.2.0",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
